@@ -1,0 +1,12 @@
+.container {
+  display: flex;
+  gap: 0.5rem; /* Equivalent to gap-2 in Tailwind */
+}
+
+.row {
+  flex-direction: row;
+}
+
+.column {
+  flex-direction: column;
+}

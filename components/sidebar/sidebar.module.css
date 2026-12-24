@@ -1,0 +1,117 @@
+.sidebar {
+  width: 80px; /* Largura padrão */
+  height: 100%;
+  background-color: #004319; /* success-color */
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 20px;
+  transition: width 0.3s ease;
+  box-shadow: 2px 0 4px rgba(0, 0, 0, 0.1);
+  /* position: relative; */
+  z-index: 999; /* Garante que a sidebar fique acima do conteúdo */
+  overflow: hidden;
+}
+
+
+.iconX,
+.iconX_closed {
+  width: 30px;
+  height: 30px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  transition: 0.2s;
+  cursor: pointer;
+}
+
+
+
+.icon,
+.icon_closed {
+  width: 80%;
+  height: 1.8px;
+  background-color: white;
+  border-radius: 7px;
+  transition: 0.2s;
+}
+
+.icon {
+  position: absolute;
+}
+
+.icon:nth-child(1) {
+  transform: rotate(50deg);
+}
+
+.icon:nth-child(2),
+.icon:nth-child(3)  {
+  transform: rotate(-50deg);
+}
+
+.icon:nth-child(3) {
+  display: none;
+}
+.sidebar.expanded {
+  width: 250px; /* Largura expandida */
+}
+
+.sidebar.expanded {
+  width: 250px; /* Largura expandida */
+}
+
+.toggleButton {
+  position: absolute;
+  top: 20px;
+  right: -12px; /* Ajuste para posicionar fora da barra */
+  background-color: #007b8b; /* secondary-color */
+  color: white;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  z-index: 99999;
+}
+
+.navigationItems {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin-top: 60px; /* Espaço para o botão de toggle */
+}
+
+.navItem {
+    align-items: center;
+    justify-content: center;
+  display: flex;
+  align-items: center;
+  padding: 15px 20px;
+  color: white;
+  text-decoration: none;
+  width: 100%;
+  transition: background-color 0.2s ease;
+}
+
+.navItem:hover {
+  background-color: rgba(0, 243, 190, 0.2); /* primary-color com opacidade */
+}
+
+.navItem svg {
+  margin-right: 15px;
+  min-width: 24px;
+}
+
+.navText {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  flex-grow: 1;
+}

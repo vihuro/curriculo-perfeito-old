@@ -1,0 +1,26 @@
+.panel {
+  width: 100%;
+  height: 100%;
+  display: flex;
+}
+.container_panel {
+  width: 100%;
+  height: 100%;
+  display: flex;
+}
+
+.leftBlock,
+.rightBlock {
+  width: 100%;
+  padding: 40px;
+}
+
+.view_pdf{
+  background-color: rgba(80, 80, 80, 0.17);
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  z-index: 999;
+}
+.leftBlock {
+}

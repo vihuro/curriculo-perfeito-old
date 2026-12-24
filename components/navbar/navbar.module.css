@@ -1,0 +1,135 @@
+.navigation {
+  width: 100%;
+  height: 100vh;
+  display: grid;
+  grid-template-rows: 100px 1fr;
+  grid-template-columns: 80px 1fr; /* Largura inicial da barra lateral para desktop */
+  grid-template-areas:
+    "navigation header"
+    "navigation body";
+  
+  transition: grid-template-columns 0.3s ease; /* Transição para a largura da barra lateral */
+}
+
+.navigation.expanded {
+  grid-template-columns: 250px 1fr; /* Largura expandida da barra lateral para desktop */
+}
+
+/* Mobile/Tablet: Barra lateral oculta por padrão, header diferente */
+@media (max-width: 768px) {
+  .navigation {
+    grid-template-columns: 1fr; /* Ocupa a largura total */
+    grid-template-areas:
+      "header"
+      "body";
+  }
+
+  .navigation_container {
+    position: fixed;
+    top: 0;
+    left: -100%; /* Inicia oculto */
+    width: 100%;
+    height: 100vh;
+    z-index: 1000;
+    transition: left 0.3s ease;
+  }
+
+  .navigation.mobileOpen .navigation_container {
+    left: 0; /* Abre totalmente em mobile */
+  }
+
+  .mobileMenuIcon {
+    display: block !important; /* Mostra o ícone de menu */
+  }
+
+  .toggleButton {
+    display: none; /* Oculta o toggle button da sidebar em mobile */
+  }
+}
+
+.header {
+  grid-area: header;
+  width: 100%;
+  background-color: #004319; /* success-color */
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 0 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.userProfile {
+  position: relative;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logoutMenu {
+  position: absolute;
+  top: 45px;
+  right: 0;
+  background-color: white;
+  border: 1px solid #CCCCCC; /* border-color */
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  z-index: 1000;
+}
+
+.logoutMenu button {
+  width: 100%;
+  padding: 10px 20px;
+  border: none;
+  background-color: transparent;
+  text-align: left;
+  cursor: pointer;
+  font-size: 14px;
+  color: #171717; /* text-primary */
+}
+
+.logoutMenu button:hover {
+  background-color: #F5F5F5; /* disabled-background */
+}
+
+.navigation_container {
+  grid-area: navigation;
+  background-color: #004319; /* success-color */
+  display: flex;
+  flex-direction: column;
+  padding: 20px 0;
+  box-shadow: 2px 0 4px rgba(0, 0, 0, 0.1);
+  position: relative;
+  /* z-index: 999999; */
+  /* overflow-y: hidden; */
+  transition: width 0.3s ease;
+}
+
+.body {
+  grid-area: body;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #F8F8F8; /* Um cinza bem claro para o corpo */
+  position: relative;
+}
+
+.loading,
+.container_message {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(86, 86, 86, 0.275);
+  z-index: 999;
+}
+
+.panel {
+  position: relative;
+  overflow: auto;
+  border-radius: 7px;
+  box-shadow: -1px 0px 20px rgba(182, 181, 181, 0.5); /* Sombra mais suave */
+  width: 100%;
+  height: 100%;
+}

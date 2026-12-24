@@ -1,0 +1,26 @@
+{
+    "porcentagemMatch": 55,
+    "statusMatch": "Baixo",
+    "parecerConsultor": "O candidato Vitor Hugo Rodrigues apresenta um perfil técnico muito forte como Tech Lead .NET, inclusive possuindo o principal diferencial competitivo da vaga: experiência no setor de Banking (adquirida no BTG Pactual até o presente momento, setembro de 2026). No entanto, sob o crivo rigoroso de um sistema ATS e uma análise de arquitetura sênior, ele falha em requisitos técnicos obrigatórios e intransigíveis para este escopo. A ausência de Apache Kafka no currículo é um dealbreaker imediato. Além disso, seu tempo de experiência formal liderando e definindo arquiteturas (calculado rigorosamente em 2 anos e 1 mês somando suas experiências como Tech Lead na ACT e Sisplus) fica abaixo dos 4 anos exigidos pela vaga, embora ele cite envolvimento secundário com arquitetura em cargos anteriores de desenvolvedor.",
+    "pontosFortes": [
+        "Experiência real em Banking (BTG Pactual), atendendo perfeitamente ao diferencial desejado pela vaga.",
+        "Sólido ecossistema .NET com forte domínio de Web APIs, microsserviços e bancos de dados como SQL Server.",
+        "Excelente bagagem em CI/CD e esteiras de deploy utilizando Azure DevOps.",
+        "Experiência comprovada acompanhando, liderando equipes de desenvolvimento e realizando code reviews."
+    ],
+    "habilidadesFaltantes": [
+        "Integração e mensageria com Apache Kafka (candidato possui RabbitMQ, Service Bus e AWS SQS, mas não Kafka).",
+        "Especificação clara de atuação com as versões exigidas .NET 8 e .NET 10 (currículo cita apenas .NET e .NET Core de forma genérica).",
+        "Experiência robusta em Cloud Azure (sua atuação recente de ponta em nuvem está muito concentrada em serviços AWS como SQS, S3, Crawler e Secret Manager)."
+    ],
+    "fatoresEliminatorios": [
+        "Ausência completa de competência ou projetos com Apache Kafka (requisito obrigatório de integração).",
+        "Tempo insuficiente de experiência sênior definindo arquiteturas de forma dedicada (possui apenas 2 anos e 1 mês como Tech Lead/Líder de Arquitetura, abaixo dos 4+ anos exigidos)."
+    ],
+    "sugestoesMelhoria": [
+        "Adicionar projetos práticos ou certificações que comprovem conhecimento em Apache Kafka imediatamente.",
+        "Explicitar o uso das versões modernas do framework (.NET 8 e .NET 10) nas experiências recentes da ACT e Sisplus.",
+        "Buscar certificações focadas em Azure (como AZ-305: Azure Solutions Architect Expert) para equilibrar o peso do seu histórico recente que é muito voltado para AWS.",
+        "Reestruturar a descrição das experiências anteriores (como na THR) para evidenciar que a 'definição de arquitetura' era uma atividade primária e não secundária, visando atingir o tempo mínimo exigido pelos robôs de ATS."
+    ]
+}

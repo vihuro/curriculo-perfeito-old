@@ -1,0 +1,63 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+}
+
+.graphLabel{
+    color: #666666; /* text-secondary */
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 55px;
+}
+
+.graphPorcent {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.green {
+  background: conic-gradient(
+    #00F3BE var(--porcentagem, 0%), /* primary-color */
+    #E0E0E0 0 /* Um cinza mais claro para o restante */
+  );
+}
+
+.yellow {
+  background: conic-gradient(
+    #FFD700 var(--porcentagem, 0%), /* warning-color */
+    #E0E0E0 0
+  );
+}
+
+.red {
+  background: conic-gradient(
+    #FF0000 var(--porcentagem, 0%), /* error-color */
+    #E0E0E0 0
+  );
+}
+
+.graphPorcent::before {
+  content: "";
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  background-color: #FFFFFF; /* background-general */
+  border-radius: 50%;
+}
+
+.graphText {
+  position: relative;
+  z-index: 1;
+  font-size: 28px;
+  font-weight: bold;
+  color: #171717; /* text-primary */
+}

@@ -1,0 +1,153 @@
+.span {
+  color: #666666; /* text-secondary */
+}
+
+.container {
+  display: flex;
+  position: relative;
+  padding: 10px 7px 7px 7px;
+  border: 1px solid #CCCCCC; /* border-color */
+  border-radius: 7px;
+  margin-bottom: 30px;
+  width: 100%;
+  transition: all 0.3s ease;
+  /* Removido p-2 daqui, já incluído no padding */
+}
+
+.container:focus-within {
+  border-color: #00F3BE; /* primary-color on focus */
+  box-shadow: 0 0 0 2px rgba(0, 243, 190, 0.2);
+}
+
+.readonly {
+  background-color: #F5F5F5; /* disabled-background */
+}
+
+.readonlyContainer {
+  position: relative;
+  padding: 5px 0 0 25px;
+  border-radius: 7px;
+  width: 100%;
+  overflow: auto;
+}
+
+.required {
+  position: absolute;
+  bottom: -85%;
+  width: 120px;
+  height: 26px;
+  right: 5px;
+  background-color: rgba(255, 0, 0, 0.2); /* error-color with opacity */
+  color: #FF0000; /* error-color */
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 5px;
+}
+
+.requiredMultiRow {
+  bottom: -35px;
+}
+
+.required::before {
+  content: "";
+  position: absolute;
+  top: -5px;
+  left: 10px;
+  width: 0;
+  height: 0;
+  border-left: 5px solid transparent;
+  border-right: 5px solid transparent;
+  border-bottom: 5px solid rgba(255, 0, 0, 0.2); /* error-color with opacity */
+}
+
+.container::before {
+  content: "";
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 98%;
+  height: 1px;
+  background-image: linear-gradient(
+    to right,
+    #00F3BE, /* primary-color */
+    #007B8B /* secondary-color */
+  );
+  transform: skewX(0deg) translateX(5px) scaleX(0);
+  transition: 0.5s;
+  transform-origin: left;
+}
+
+.readonly {
+  min-height: 40px;
+  max-height: 200px;
+}
+
+.label,
+.labelMultiRow,
+.labelReadonly {
+  position: absolute;
+  color: #666666; /* text-secondary */
+  font-size: 14px;
+  left: 20px;
+  top: 22%;
+  transition: 0.5s;
+}
+
+.labelMultiRow {
+  left: 10px;
+  padding: 2px;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.input {
+  border: none;
+  outline: none;
+  width: 100%;
+  color: #171717; /* text-primary */
+  background-color: transparent;
+}
+
+.container:has(.input:focus):before {
+  transform: skewX(0deg) translateX(5px) scaleX(1);
+}
+
+.input:focus ~ .labelMultiRow,
+.input:valid ~ .labelMultiRow,
+.labelReadonly {
+  top: -15px;
+  background-color: #00F3BE; /* primary-color */
+  color: #171717; /* text-primary (ou um cinza escuro para contraste) */
+}
+
+.input:focus ~ .label,
+.input:valid ~ .label {
+  top: -45%;
+  left: 10px;
+  background-color: #00F3BE; /* primary-color */
+  padding: 2px;
+  border-radius: 5px;
+  font-size: 14px;
+  color: #171717; /* text-primary (ou um cinza escuro para contraste) */
+}
+
+.labelReadonly {
+  top: -14px;
+  left: 10px;
+  padding: 2px;
+  border-radius: 5px;
+  font-size: 14px;
+  color: #171717; /* text-primary (ou um cinza escuro para contraste) */
+}
+
+.labelReadonly .primary{
+  background-color: #00F3BE; /* primary-color */
+
+}
+
+.warning{
+  background-color: red ;
+  color: white;
+}

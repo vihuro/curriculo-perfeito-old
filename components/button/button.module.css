@@ -1,0 +1,84 @@
+.container {
+  border-radius: 7px;
+  border: 1px solid #004319; /* success-color */
+  transition: all 0.2s ease;
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+
+.container.disabled {
+  border: 1px solid rgba(0, 67, 25, 0.3); /* success-color with opacity */
+  pointer-events: none;
+  box-shadow: none;
+}
+
+.disabled .button {
+  background-color: rgba(0, 67, 25, 0.15); /* success-color with more opacity */
+  color: rgba(0, 67, 25, 0.4); /* success-color with more opacity */
+}
+
+.isLoading::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 67, 25, 0.3); /* Cor do preenchimento do loading */
+  transform-origin: left; /* Faz a animação começar da esquerda */
+  animation: sweep 2.5s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+  z-index: 0;
+}
+
+@keyframes sweep {
+  /* 0% a 50%: Cresce da esquerda para a direita */
+  0% {
+    transform-origin: left;
+    transform: scaleX(0);
+  }
+  49.9% {
+    transform-origin: left;
+    transform: scaleX(1);
+  }
+  /* 50% a 100%: Encolhe puxando da esquerda em direção à direita */
+  50% {
+    transform-origin: right;
+    transform: scaleX(1);
+  }
+  100% {
+    transform-origin: right;
+    transform: scaleX(0);
+  }
+}
+
+.button {
+  padding: 10px;
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+  color: #004319; /* success-color */
+  background-color: transparent;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 7px;
+  font-weight: 600;
+}
+
+.disabled:hover.container:hover {
+  background-color: none;
+}
+
+.container:hover {
+  background-color: #004319; /* success-color */
+  transform: translateY(-2px);
+  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15);
+}
+
+.container:hover .button {
+  color: white;
+}

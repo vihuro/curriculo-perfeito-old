@@ -1,0 +1,42 @@
+.view_pdf {
+  background-color: rgba(0, 0, 0, 0.6); /* Fundo semi-transparente escuro */
+  width: 100%;
+  height: 100%;
+  position: fixed; /* Fixar o modal na tela */
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.header {
+  width: 90%; /* Ajuste a largura do header conforme o container do iframe */
+  max-width: 900px; /* Max-width para o modal */
+  margin-bottom: 16px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.iframeContainer {
+  flex: 1;
+  width: 90%; /* Ajuste a largura do iframe */
+  max-width: 900px; /* Max-width para o iframe */
+  background-color: #FFFFFF; /* Fundo branco para o container do PDF */
+  border: 1px solid #CCCCCC; /* border-color */
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.loadingMessage {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  color: #171717; /* text-primary */
+  font-size: 18px;
+}

@@ -1,0 +1,54 @@
+.container {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container_panel {
+  min-width: 400px;
+  max-width: 600px;
+  gap: 10px;
+  min-height: 200px;
+  background-color: #FFFFFF; /* Fundo branco */
+  border-radius: 7px;
+  display: grid;
+  grid-template-rows: 1fr auto;
+  grid-template-columns: 1fr 80px;
+  grid-template-areas:
+    "body icon"
+    "button button";
+  padding: 20px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2); /* Sombra mais pronunciada */
+}
+
+.body {
+  grid-area: body;
+  display: flex;
+  align-items: center;
+  color: #171717; /* text-primary */
+  padding: 5px;
+  margin-right: 20px;
+  font-size: 16px;
+}
+
+.span{
+  line-height: 1.5;
+}
+
+.icon {
+  grid-area: icon;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.button {
+  grid-area: button;
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  gap: 40px;
+  justify-content: flex-end; /* Alinhar botões à direita */
+  margin-top: 15px;
+}
